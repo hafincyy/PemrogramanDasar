@@ -105,7 +105,7 @@ $nilaiTertinggi = -1;   // nilai akhir tertinggi sementara
             Nilai akhir tertinggi: <strong><?= htmlspecialchars($tertinggi["nama"]) ?></strong>
             (NIM <?= htmlspecialchars($tertinggi["nim"]) ?>)
             dengan nilai <strong><?= number_format($nilaiTertinggi, 2) ?></strong>
-        </div>
+        </div> 
     <?php } ?>
 </body>
 
