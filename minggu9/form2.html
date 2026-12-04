@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><title>Form 2 - Select, Radio, Checkbox</title></head>
+<body>
+<h2>Form Pendaftaran</h2>
+<form action="proses2.php" method="post">
+  Nama: <input type="text" name="nama"><br><br>
+
+  Jenis Kelamin:
+  <!-- radio: name sama = satu grup -->
+  <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+  <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+
+  Program Studi:
+  <select name="prodi">
+    <option value="">-- Pilih --</option>
+    <option value="Informatika">Informatika</option>
+    <option value="Sistem Informasi">Sistem Informasi</option>
+    <option value="Teknik Komputer">Teknik Komputer</option>
+  </select><br><br>
+
+  Hobi:
+  <!-- checkbox jamak: pakai [] -->
+  <input type="checkbox" name="hobi[]" value="Coding"> Coding
+  <input type="checkbox" name="hobi[]" value="Gaming"> Gaming
+  <input type="checkbox" name="hobi[]" value="Membaca"> Membaca<br><br>
+
+  <!-- checkbox tunggal -->
+  <input type="checkbox" name="setuju" value="ya"> Setuju dengan ketentuan<br><br>
+
+  <button type="submit">Daftar</button>
+</form>
+</body>
+</html>
